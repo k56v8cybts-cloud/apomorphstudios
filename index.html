@@ -4,23 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apomorph Studios</title>
-<meta name="description" content="Apomorph Studios: Apps rund um Natur und Erdgeschichte">
+<meta name="description" content="Apomorph Studios baut Apps rund um Erdgeschichte, Vögel und Verwandtschaft: Eramaster, Flatteratlas und Taxonomy Guessr.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#070f33">
+<link rel="preload" href="assets/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site"><nav><a class="home" href="index.html">Apomorph Studios</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="datenschutz/index.html">Datenschutz</a></nav></header>
-<main>
-<h1>Apomorph Studios</h1>
-<p>Apps rund um Natur und Erdgeschichte.</p>
-<p class="muted">Private, nicht-kommerzielle Lern- und Hobbyprojekte.</p>
-<ul class="apps">
-<li><h2>Eramaster</h2><p>Lernspiel zur Erdgeschichte.</p>
-<p class="links"><a href="https://era-master.com">era-master.com</a></p></li>
-<li><h2>Flatteratlas</h2><p>Vogel-Atlas mit Sichtungen, Vogelstimmen und Quiz.</p>
-<p class="links">In Arbeit</p></li>
-<li><h2>Taxonomy Guessr</h2><p class="links">In Arbeit</p></li>
+<div class="hero">
+<header class="site"><nav aria-label="Hauptmenü"><a class="home" href="index.html">Apomorph Studios</a><a href="#apps">Apps</a><a href="#ueber">Über</a><a href="support.html">Support</a></nav></header>
+<div class="wrap intro">
+<h1>Apps mit gemeinsamen Vorfahren</h1>
+<p>Drei Spiele und Werkzeuge rund um Erdgeschichte, Vögel und Verwandtschaft. Jeder Ast bringt etwas Neues mit.</p>
+</div>
+<div class="wrap" id="apps">
+<ul class="tips">
+<li><a href="#eramaster"><span class="name">Eramaster</span><span class="disc eramaster"><img src="assets/eramaster.svg" alt="" width="1200" height="800"></span></a></li>
+<li><a href="#flatteratlas"><span class="name">Flatteratlas</span><span class="disc flatteratlas"><img src="assets/flatteratlas.svg" alt="" width="420" height="340"></span></a></li>
+<li><a href="#taxonomy-guessr"><span class="name">Taxonomy Guessr</span><span class="disc taxonomy-guessr"><img src="assets/taxonomy-guessr.svg" alt="" width="400" height="400"></span></a></li>
 </ul>
+<!-- Stammbaum: Äste als SVG, Merkmale als Text darüber. Spaltenmitten liegen bei 1/6, 3/6 und 5/6 der Breite. -->
+<div class="tree" aria-hidden="true">
+<svg viewBox="0 0 1200 270" preserveAspectRatio="none"><path d="M200 0V160Q200 180 220 180H780Q800 180 800 160V110M600 0V90Q600 110 620 110H980Q1000 110 1000 90V0M500 180V270" vector-effect="non-scaling-stroke"/></svg>
+<span style="--x:16.67%;--y:34%">Tiefenzeit</span>
+<span style="--x:50%;--y:20%">Gefieder</span>
+<span style="--x:83.33%;--y:20%">Ordnung</span>
+<span style="--x:66.67%;--y:53%">Lebewesen</span>
+</div>
+</div>
+</div>
+<main>
+<section class="about" id="ueber"><div class="wrap">
+<h2>Was heißt apomorph?</h2>
+<p>Eine Apomorphie ist ein Merkmal, das in der Evolution neu entstanden ist, zum Beispiel das Fell der Säugetiere. Genau solche kleinen Neuerungen wollen wir bauen: Apps, mit denen man Natur neu entdeckt.</p>
+</div></section>
+<section class="app" id="eramaster"><div class="wrap">
+<div><h2>Eramaster</h2><p>Das Lernspiel zur Erdgeschichte: Zeitalter ordnen, Lebewesen einsortieren, 4,6 Milliarden Jahre begreifen.</p><a class="button" href="https://era-master.com">Jetzt im Browser spielen</a></div>
+<img src="assets/eramaster.svg" alt="" width="1200" height="800">
+</div></section>
+<section class="app" id="flatteratlas"><div class="wrap">
+<div><h2>Flatteratlas</h2><p>Dein Vogel-Atlas: Sichtungen festhalten, Vogelstimmen hören, im Quiz dazulernen.</p><p class="status">In Arbeit</p></div>
+<img src="assets/flatteratlas.svg" alt="" width="420" height="340">
+</div></section>
+<section class="app" id="taxonomy-guessr"><div class="wrap">
+<div><h2>Taxonomy Guessr</h2><p>Das Ratespiel zur Systematik: Wer ist mit wem verwandt?</p><p class="status">In Arbeit</p></div>
+<img src="assets/taxonomy-guessr.svg" alt="" width="400" height="400">
+</div></section>
 </main>
-<footer><a href="support.html">Support</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz/index.html">Datenschutz</a></footer>
+<footer class="site">
+<div>
+<p class="big">Frage, Fehler oder Idee?</p>
+<p>Schreib an <a href="mailto:kontakt@apomorphstudios.de">kontakt@apomorphstudios.de</a></p>
+</div>
+<nav aria-label="Rechtliches"><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="datenschutz/index.html">Datenschutz</a></nav>
+</footer>
 </body>
 </html>
